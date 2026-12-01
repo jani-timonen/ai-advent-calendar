@@ -9,6 +9,16 @@ Examples use HTML, CSS, JavaScript, and Canvas, but any framework or game engine
 
 If you haven't started from day 1 but want to jump in in the middle of the run, you can always take example of previous day and use that as starting point!
 
-Examples can be found from `examples/` directory
+Examples of previous days can be found from `examples/` directory.
 
 ## Tasks
+
+### Day 1 — First flight
+
+| | |
+|---|---|
+| **Task** | Use AI to start a minimal browser game. Draw a placeholder sleigh and make it move up and down with the arrow keys. |
+| **Done when** | The game opens in your browser, you can see the sleigh, and both keys move it in the expected direction. |
+| **AI skill** | Bootstrap a project with a focused prompt. |
+| **Example prompt** | I want to create simple game using HTML + JS + CSS + Canvas. Bootstrap this project to contain simple html page with red square that can move up and down in game window. |
+| **Optional bonus** | Make the placeholder look more like a sleigh using simple shapes. |
