@@ -22,3 +22,15 @@ Examples of previous days can be found from `examples/` directory.
 | **AI skill** | Bootstrap a project with a focused prompt. |
 | **Example prompt** | I want to create simple game using HTML + JS + CSS + Canvas. Bootstrap this project to contain simple html page with red square that can move up and down in game window. |
 | **Optional bonus** | Make the placeholder look more like a sleigh using simple shapes. |
+
+### Day 2 — Test the flight controls
+
+| | |
+|---|---|
+| **Task** | Use AI to set up a small automated test harness. Test what happens to the sleigh’s vertical position when the player presses up or down. If needed, separate the movement rule from keyboard input and drawing so you can test it directly. For plain JavaScript, a `tests.html` page that shows pass/fail results is enough.<br> Feel free to use testing tools of framework of your choice if not creating Canvas based game. |
+| **Done when** | You can run your tests and see passing checks for both directions without playing the game. |
+| **AI skill** | Ask AI to write tests for existing behaviour, then check that the assertions describe what should happen rather than copying what the code does. |
+| **Example prompt** | Create test suite for this game. Test should contain checking that seligh moves up and down with keys. Test should test that sleigh stays inside game window. Create tests in test.html |
+| **Starting point** | Your game from previous day or example from `examples/day-1`|
+| **Optional bonus** | Add a test that tests sleigh's horizontal movement. After seeing failed test, tell the agent to implement horizontal movement |
+
