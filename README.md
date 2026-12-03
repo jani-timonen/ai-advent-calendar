@@ -34,3 +34,13 @@ Examples of previous days can be found from `examples/` directory.
 | **Starting point** | Your game from previous day or example from `examples/day-1`|
 | **Optional bonus** | Add a test that tests sleigh's horizontal movement. After seeing failed test, tell the agent to implement horizontal movement |
 
+### Day 3 — Give your agent instructions
+
+| | |
+|---|---|
+| **Task** | Read the existing [AGENTS.md](AGENTS.md), then copy it into your game project. Adapt it if needed, for example by updating the stack or adding how you run your tests. <br>Check [this guide](AGENTSMD_FOR_CHATGPT.md) for ChatGPT instructions on using `AGENTS.md`. <br>Use this new TDD-worflow to add scrolling night sky with stars to the game|
+| **Done when** | Your project has an `AGENTS.md`, you’ve seen a test for star movement fail before implementation and pass afterward, and the stars scroll behind the controllable sleigh. |
+| **AI skill** | Give AI reusable project instructions and use them to follow a test-driven development (TDD) workflow. |
+| **Example prompt** | Implement infinitely scrolling night sky to the background. Add stars to the night sky. Stars are white dots with slight variation in size |
+| **Starting point** | Your game from previous day or example from `examples/day-2`|
+| **Optional bonus** | Give some stars a different brightness. |

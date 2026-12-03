@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Santa Game Tests</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      body { place-items: start; }
+      main { margin-inline: 1rem; }
+      .pass { color: #86efac; }
+      .fail { color: #fca5a5; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Santa Game Tests</h1>
+      <p id="summary" role="status">Running tests…</p>
+      <ul id="results"></ul>
+      <div hidden><canvas id="game" width="640" height="360"></canvas></div>
+    </main>
+
+    <script>
+      const sleighTests = (() => {
+        const gameCanvas = document.querySelector('#game');
+        const drawing = gameCanvas.getContext('2d');
+        const fillRect = drawing.fillRect.bind(drawing);
+        const results = document.querySelector('#results');
+        let nextFrame;
+        let time = 0;
+        let sleigh;
+        let passed = 0;
+
+        // Run the real game loop with a fixed clock, and capture the sleigh's
+        // drawing coordinates before the canvas can clip anything offscreen.
+        window.requestAnimationFrame = (callback) => { nextFrame = callback; };
+        drawing.fillRect = (x, y, width, height) => {
+          sleigh = { x, y, width, height };
+          fillRect(x, y, width, height);
+        };
+
+        function assert(condition, message) {
+          if (!condition) throw new Error(message);
+        }
+
+        function advanceFrame() {
+          assert(nextFrame, 'The game did not schedule an animation frame.');
+          const callback = nextFrame;
+          nextFrame = undefined;
+          sleigh = undefined;
+          callback(time);
+          time += 1000 / 60;
+          assert(sleigh, 'The game did not draw the sleigh.');
+          return sleigh;
+        }
+
+        function holdKey(key, frames, checkFrame = () => {}) {
+          gameCanvas.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }));
+          try {
+            for (let i = 0; i < frames; i++) checkFrame(advanceFrame());
+            return sleigh;
+          } finally {
+            gameCanvas.dispatchEvent(new KeyboardEvent('keyup', { key, bubbles: true }));
+          }
+        }
+
+        function assertInside({ x, y, width, height }) {
+          assert(x >= 0 && x + width <= gameCanvas.width && y >= 0 && y + height <= gameCanvas.height,
+            `Sleigh at (${x}, ${y}) with size ${width} × ${height} extends outside the game window.`);
+        }
+
+        function test(name, run) {
+          const result = document.createElement('li');
+          try {
+            run();
+            passed++;
+            result.className = 'pass';
+            result.textContent = `PASS: ${name}`;
+          } catch (error) {
+            result.className = 'fail';
+            result.textContent = `FAIL: ${name} — ${error.message}`;
+          }
+          results.append(result);
+        }
+
+        return function run() {
+          test('Arrow Up moves the sleigh up', () => {
+            const start = advanceFrame();
+            const end = holdKey('ArrowUp', 5);
+            assert(end.y < start.y, `Expected y below ${start.y}, got ${end.y}.`);
+          });
+
+          test('Arrow Down moves the sleigh down', () => {
+            const start = advanceFrame();
+            const end = holdKey('ArrowDown', 5);
+            assert(end.y > start.y, `Expected y above ${start.y}, got ${end.y}.`);
+          });
+
+          // Two simulated seconds is enough to cross the entire canvas.
+          test('Holding Arrow Up stops the sleigh at the top edge', () => {
+            const end = holdKey('ArrowUp', 120, assertInside);
+            assert(end.y === 0, `Expected the sleigh at y = 0, got ${end.y}.`);
+          });
+
+          test('Holding Arrow Down stops the sleigh at the bottom edge', () => {
+            const end = holdKey('ArrowDown', 120, assertInside);
+            const bottom = end.y + end.height;
+            assert(bottom === gameCanvas.height, `Expected the bottom at ${gameCanvas.height}, got ${bottom}.`);
+          });
+
+          document.querySelector('#summary').textContent = `${passed} of ${results.children.length} tests passed.`;
+        };
+      })();
+    </script>
+    <script src="game.js"></script>
+    <script>sleighTests();</script>
+  </body>
+</html>
