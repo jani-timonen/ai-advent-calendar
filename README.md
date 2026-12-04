@@ -44,3 +44,14 @@ Examples of previous days can be found from `examples/` directory.
 | **Example prompt** | Implement infinitely scrolling night sky to the background. Add stars to the night sky. Stars are white dots with slight variation in size |
 | **Starting point** | Your game from previous day or example from `examples/day-2`|
 | **Optional bonus** | Give some stars a different brightness. |
+
+### Day 4 — Rooftops ahead
+
+| | |
+|---|---|
+| **Task** | Add simple rooftops and chimneys that scroll across the bottom of the screen. |
+| **Done when** | The rooftop test passes, rooftops keep coming, and each chimney moves with its rooftop. |
+| **AI skill** | Analyze existing behaviour and build on top of it |
+| **Example prompt** | We need to add moving rooftops to the game. Analyze the game first and tell how we could easily add this to existing behaviour. Don't implement changes before I have given permission to do so |
+| **Starting point** | Your game from previous day or example from `examples/day-3`|
+| **Optional bonus** | Alternate between different type of buildings |
