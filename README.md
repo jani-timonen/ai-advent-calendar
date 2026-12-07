@@ -55,3 +55,15 @@ Examples of previous days can be found from `examples/` directory.
 | **Example prompt** | We need to add moving rooftops to the game. Analyze the game first and tell how we could easily add this to existing behaviour. Don't implement changes before I have given permission to do so |
 | **Starting point** | Your game from previous day or example from `examples/day-3`|
 | **Optional bonus** | Alternate between different type of buildings |
+
+### Day 5 — Diagram the game and leave a handover
+
+| | |
+|---|---|
+| **Task** | Use AI to create a small flowchart in `ARCHITECTURE.md` showing how keyboard input reaches the game rules and changes what gets drawn. Use Mermaid or plain text. Check the arrows against the code, then add short handover notes on how to open the game and where to find and run the tests. Link to the handover from `AGENTS.md`. |
+| **Done when** | The diagram and notes match your files, and a fresh AI session can use them to tell you where to change sleigh movement and how to run its tests. |
+| **AI skill** | Turn code into a diagram, verify that it reflects how the game works, and save it for future sessions. |
+| **Example prompt** | Implement ARCHITECTURE.md. It has short explain how the game works. Implement sequence diagram that shows how player input ends up to sleigh movement in different systems. Use mermaid syntaxt for charts. Add new step to our AGENTS.md to update ARCHITECTURE.md if required. |
+| **Optional bonus** | Add a second diagram showing how the movement tests exercise the game rules without drawing a frame. |
+
+This is the start point of doing each task in their own session if you haven't already done so. Handover is done via documentation like `ARCHITECTURE.md`.
