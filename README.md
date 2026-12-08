@@ -64,6 +64,19 @@ Examples of previous days can be found from `examples/` directory.
 | **Done when** | The diagram and notes match your files, and a fresh AI session can use them to tell you where to change sleigh movement and how to run its tests. |
 | **AI skill** | Turn code into a diagram, verify that it reflects how the game works, and save it for future sessions. |
 | **Example prompt** | Implement ARCHITECTURE.md. It has short explain how the game works. Implement sequence diagram that shows how player input ends up to sleigh movement in different systems. Use mermaid syntaxt for charts. Add new step to our AGENTS.md to update ARCHITECTURE.md if required. |
+| **Starting point** | Your game from previous day or example from `examples/day-4`|
 | **Optional bonus** | Add a second diagram showing how the movement tests exercise the game rules without drawing a frame. |
 
 This is the start point of doing each task in their own session if you haven't already done so. Handover is done via documentation like `ARCHITECTURE.md`.
+
+
+### Day 6 — Speak the same language
+
+| | |
+|---|---|
+| **Task** | Use AI to draft a `GLOSSARY.md` with three to five game terms, such as *sleigh*, *rooftop*, and *chimney*. Agree on one name for each concept and link the glossary from `AGENTS.md`. |
+| **Done when** | Each entry has a short definition in game terms, and you’ve used the glossary in a prompt about the game. |
+| **AI skill** | Establish shared vocabulary so you and your AI agent mean the same thing when discussing a feature. |
+| **Example prompt** | Create GLOSSARY.md. In this glossary we will have terms that we use when developing the game. Each term has explanation. Add instructions to use GLOSSARY.md into AGENTS.md. In first version of glossary we have sleigh that references to player and game world that references to actual game window. |
+| **Starting point** | Your game from previous day or example from `examples/day-5`|
+| **Optional bonus** | Ask AI to spot an inconsistent term in the code or docs and suggest a clearer name. No rename is required. |
