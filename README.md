@@ -80,3 +80,14 @@ This is the start point of doing each task in their own session if you haven't a
 | **Example prompt** | Create GLOSSARY.md. In this glossary we will have terms that we use when developing the game. Each term has explanation. Add instructions to use GLOSSARY.md into AGENTS.md. In first version of glossary we have sleigh that references to player and game world that references to actual game window. |
 | **Starting point** | Your game from previous day or example from `examples/day-5`|
 | **Optional bonus** | Ask AI to spot an inconsistent term in the code or docs and suggest a clearer name. No rename is required. |
+
+### Day 7 — Presents away
+
+| | |
+|---|---|
+| **Task** | Add a key that drops a present from the sleigh. Before coding, try to figure out different requirements for how present should fall and what happens when it leaves the screen |
+| **Done when** | Pressing the drop key releases a present that falls and disappears off-screen. Holding the key and pressing it again mid-drop behave as you agreed. |
+| **AI skill** | Ask AI to surface ambiguous requirements instead of silently turning guesses into code. |
+| **Example prompt** | Implement dropping the present when player press space bar. We need to plan how the present drops and refine missing requirements. Lets plan first and implement after that  |
+| **Starting point** | Your game from previous day or example from `examples/day-6`|
+| **Optional bonus** | Add trailing line effect for the present when it drops |
