@@ -91,3 +91,14 @@ This is the start point of doing each task in their own session if you haven't a
 | **Example prompt** | Implement dropping the present when player press space bar. We need to plan how the present drops and refine missing requirements. Lets plan first and implement after that  |
 | **Starting point** | Your game from previous day or example from `examples/day-6`|
 | **Optional bonus** | Add trailing line effect for the present when it drops |
+
+### Day 8 — Special delivery
+
+| | |
+|---|---|
+| **Task** | Add a visible score for deliveries. Ask AI to suggest examples of hits, misses, and cases where one present might score twice. Decide what counts as a delivery and turn those examples into tests before implementing the rule. |
+| **Done when** | A present entering a chimney scores once. A miss doesn’t score, and the total is visible while you play. |
+| **AI skill** | Turn edge cases into tests that describe the intended behaviour, not just the easiest implementation. |
+| **Example prompt** | Presents need to give player score. Score has to be visible in top right corner of the game world. Present is delivered when it hits the chimney. Once present hits the chimney, it disappears and adds 1 to the score |
+| **Starting point** | Your game from previous day or example from `examples/day-7`|
+| **Optional bonus** | Show a brief `+1` above the chimney after a delivery. |
