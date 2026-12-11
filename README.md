@@ -102,3 +102,14 @@ This is the start point of doing each task in their own session if you haven't a
 | **Example prompt** | Presents need to give player score. Score has to be visible in top right corner of the game world. Present is delivered when it hits the chimney. Once present hits the chimney, it disappears and adds 1 to the score |
 | **Starting point** | Your game from previous day or example from `examples/day-7`|
 | **Optional bonus** | Show a brief `+1` above the chimney after a delivery. |
+
+### Day 9 — Pause for a moment
+
+| | |
+|---|---|
+| **Task** | Pause the game while its tab is hidden. Ask AI which API fits your stack, confirm its advice in the official docs. For plain browser JavaScript, look at the Page Visibility API. |
+| **Done when** | Switching away pauses the game. When you return, play resumes without the sleigh, rooftops, or presents jumping ahead. |
+| **AI skill** | Check AI’s API advice against primary documentation and a small experiment. |
+| **Example prompt** | We need to add feature where game pauses when browser tab is not active. Is there browser API that fits the purpose? |
+| **Starting point** | Your game from previous day or example from `examples/day-8`|
+| **Optional bonus** | Add a keyboard shortcut to pause and resume while the tab is visible. |
