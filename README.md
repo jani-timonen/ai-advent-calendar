@@ -113,3 +113,14 @@ This is the start point of doing each task in their own session if you haven't a
 | **Example prompt** | We need to add feature where game pauses when browser tab is not active. Is there browser API that fits the purpose? |
 | **Starting point** | Your game from previous day or example from `examples/day-8`|
 | **Optional bonus** | Add a keyboard shortcut to pause and resume while the tab is visible. |
+
+### Day 10 — Start again
+
+| | |
+|---|---|
+| **Task** | Add a restart control. Ask AI to compare two approaches, such as resetting the current run or creating a fresh one. Pick the one that best fits your code. |
+| **Done when** | Restarting sets the score to zero, clears falling presents, and lets you start delivering again without reloading the page. |
+| **AI skill** | Ask for concrete trade-offs before choosing an implementation. |
+| **Example prompt** | Lets implement restart. Give me couple ideas how we could implement the restart for the game. |
+| **Starting point** | Your game from previous day or example from `examples/day-9`|
+| **Optional bonus** | Add a best-score display that stays visible across restarts. |
