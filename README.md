@@ -124,3 +124,14 @@ This is the start point of doing each task in their own session if you haven't a
 | **Example prompt** | Lets implement restart. Give me couple ideas how we could implement the restart for the game. |
 | **Starting point** | Your game from previous day or example from `examples/day-9`|
 | **Optional bonus** | Add a best-score display that stays visible across restarts. |
+
+### Day 11 — Those nasty birds!
+
+| | |
+|---|---|
+| **Task** | Implement flying birds as enemies. After birds have been implemented, implement hit detection and player taking damage|
+| **Done when** | There are birds flying from the edge of the screen, and their hit is detected and player loses life |
+| **AI skill** | Implement feature in smaller increments |
+| **Example prompt** | Lets implement flying birds in two steps. In first step we implement birds that fly from the edge of the screen. After I have verified they work, we implement hit detection and player losing life. Life will be visible as hearts in game screen  |
+| **Starting point** | Your game from previous day or example from `examples/day-10`|
+| **Optional bonus** |  Add floating power up that gives player short immunity |
