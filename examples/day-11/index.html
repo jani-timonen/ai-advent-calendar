@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Santa Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Santa Game</h1>
+      <p id="controls">
+        Hold an arrow key (<kbd>←</kbd>, <kbd>→</kbd>, <kbd>↑</kbd>, or <kbd>↓</kbd>) to move the sleigh.
+        Press <kbd>Space</kbd> to drop a present. Press <kbd>P</kbd> to pause or resume.
+        Press <kbd>R</kbd> or choose <button id="restart" type="button" aria-keyshortcuts="R">Restart</button> to start over.
+      </p>
+      <canvas id="game" width="640" height="360" tabindex="-1" aria-label="Game area" aria-describedby="controls">
+        This game requires a browser that supports Canvas.
+      </canvas>
+      <section aria-labelledby="high-scores-heading">
+        <h2 id="high-scores-heading">High scores</h2>
+        <p>Scores are recorded when you restart.</p>
+        <ol id="high-scores"></ol>
+      </section>
+    </main>
+  </body>
+</html>

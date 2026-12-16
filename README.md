@@ -135,3 +135,14 @@ This is the start point of doing each task in their own session if you haven't a
 | **Example prompt** | Lets implement flying birds in two steps. In first step we implement birds that fly from the edge of the screen. After I have verified they work, we implement hit detection and player losing life. Life will be visible as hearts in game screen  |
 | **Starting point** | Your game from previous day or example from `examples/day-10`|
 | **Optional bonus** |  Add floating power up that gives player short immunity |
+
+### Day 12 — Follow the evidence
+
+| | |
+|---|---|
+| **Task** | Example game seems to have a bug. A lower score can overwrite a higher score when the game is open in two tabs. Try to find the cause of this bug. Alternatively try to figure out if your game has any bugs that should be fixed  |
+| **Done when** | The regression test fails before the fix and passes after it. Bug is fixed|
+| **AI skill** | Use reproduction steps and observations to investigate a bug rather than asking AI to guess or rewrite the code. |
+| **Example prompt** | Bug report: Highscores can be overwritten when game is played in two different tabs. Find the root cause of this bug, explain it to me and suggest the fix. |
+| **Starting point** | Example from `examples/day-11`. Alternatevily you can figure out if your own game has bugs.|
+| **Optional bonus** | Ask for broader bug report. Ask AI to explain possible bugs, when they can happen and recommend the fixes |
