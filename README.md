@@ -146,3 +146,15 @@ This is the start point of doing each task in their own session if you haven't a
 | **Example prompt** | Bug report: Highscores can be overwritten when game is played in two different tabs. Find the root cause of this bug, explain it to me and suggest the fix. |
 | **Starting point** | Example from `examples/day-11`. Alternatevily you can figure out if your own game has bugs.|
 | **Optional bonus** | Ask for broader bug report. Ask AI to explain possible bugs, when they can happen and recommend the fixes |
+
+### Day 13 — Tidy the workshop
+
+| | |
+|---|---|
+| **Task** | Ask AI to improve strcuture and readability of your code. Ask for suggestions and implement one of the suggested changes |
+| **Done when** | Parts of your code now have better structure and readability |
+| **AI skill** | Improve the quality of code base with AI |
+| **Example prompt** | How could we improve structure and readability of our game code? Give me some suggestions |
+| **Starting point** | Your game from previous day or example from `examples/day-12`|
+| **Optional bonus** | Implement some more (or all) of suggested changes |
+
