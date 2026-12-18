@@ -158,3 +158,14 @@ This is the start point of doing each task in their own session if you haven't a
 | **Starting point** | Your game from previous day or example from `examples/day-12`|
 | **Optional bonus** | Implement some more (or all) of suggested changes |
 
+### Day 14 — Look at this photograph
+
+| | |
+|---|---|
+| **Task** | Take a sceenshot of your game. Use a drawing program to draw improvements you want to see (i.e with UI or visual effects). Ask AI to check that screenshot and implement requested changes|
+| **Done when** | AI has implemented all improvements from your screenshot |
+| **AI skill** | Give AI image to work with |
+| **Example prompt** | Check @santa-game-improvements.png, I have added couple improvements into that picture that I want to implement|
+| **Starting point** | Your game from previous day or example from `examples/day-13`|
+| **Optional bonus** | Ask AI to generate preview of the changes as image before making the changes |
+
